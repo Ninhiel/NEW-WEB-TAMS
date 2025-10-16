@@ -1,0 +1,1044 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+header {
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #222222;
+    width: 100%;
+}
+header nav a {
+    text-decoration: none;
+    color: white;
+    margin: 20px;
+    font-size: 13px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header .Social-Media {
+    margin-left: 50px;
+}
+
+header .Social-Media a {
+    text-decoration: none;
+    color: white;
+    margin: 15px;
+    font-size: 13px;
+    font-family: Arial, Helvetica, sans-serif; 
+}
+
+header .Title h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white    ;
+    font-size: 10px;
+}
+
+
+
+
+
+
+
+
+/* burger navbar */
+.NavBar {
+    color: white;
+    position: relative;
+    display: none;
+}
+
+
+.NavContainer {
+    display: none;
+    background-color: rgb(255, 255, 255);
+    height: 600px;
+    width: 200px;
+    position: absolute;
+    right: -10px;
+    top: -10px;
+    color: black;
+}
+
+.exitNavBar {
+    position: absolute;
+    right: 0;
+    padding: 15px;
+    color: red;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+/* responsive for Header */
+
+@media (max-width: 705px) {
+    header nav, .Social-Media {
+        display: none;
+    }
+    header {
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-between;
+    align-items: center;
+    background-color: #222222;
+}
+.NavBar {
+    color: white;
+    position: relative;
+    display: flex;
+}
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* for Section */
+section {
+    border-bottom: solid 4px rgb(237, 237, 237);
+    height: 160px;
+      box-shadow: 0 4px 9px -1px rgba(0,0,0,0.1);
+}
+
+.Middle {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.Middle .title {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+.middle .title h1 {
+    font-weight: 600px ;
+}
+.imageExAMPLE{
+    display: flex;
+    width: calc(700px * 3); /* 3 slides */
+    transition: transform 0.8s ease-in-out;
+    margin-top: 20px;
+    height: 80px;
+    width: 700px;
+}
+
+  /* Colored divs representing images */
+  .slide1 { background-color: #e74c3c; }  /* Red */
+  .slide2 { background-color: #27ae60; }  /* Green */
+  .slide3 { background-color: #2980b9; }  /* Blue */
+
+ .slide {
+    height: 80px;
+    width: 700px;
+    flex-shrink: 0;
+  }
+
+  .banner-feu {
+    overflow: hidden;
+    position: relative;
+  }
+.bottomNavBAR {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.bottomNavBAR a {
+    margin: 15px;
+    color: #222222;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 550;
+}
+
+.bottomNavBAR .fa-caret-down {
+    color: rgb(161, 161, 161);
+}
+
+
+.Fp {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+
+.titleFp {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 15px;
+    gap: 140px;
+    align-items: center;
+}
+
+.titleFp .highlight {
+    background-color: black;
+    color: white;
+    font-weight: 600;
+    padding: 12px;
+    font-size: 13px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.titleFp .textNext {
+    font-family: Arial, Helvetica, sans-serifs;
+    color: rgb(53, 53, 53);
+}
+
+.image {
+    display: flex;
+    justify-content: center;
+}
+
+
+/* responsive for section */
+
+@media (max-width: 900px) {
+.Middle .banner-feu .imageExAMPLE {
+    background-color: #222222;
+    margin-top: 20px;
+    height: 80px;
+    width: 500px;
+}
+
+section {
+    border-bottom: solid 4px rgb(237, 237, 237);
+    height: 190px;
+    box-shadow: 0 4px 9px -1px rgba(0,0,0,0.1);
+}
+
+.Middle {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+}
+
+
+@media (max-width: 700px) {
+.Middle .banner-feu .imageExAMPLE {
+    display: none;
+}
+section {
+    border-bottom: solid 4px rgb(237, 237, 237);
+    height: 130px;
+      box-shadow: 0 4px 9px -1px rgba(0,0,0,0.1);
+}
+.Middle {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+}
+@media (max-width: 500px) {
+    .bottomNavBAR {
+        display: none;
+    }
+    .title h1 {
+        font-size: 20px;
+        margin-top: 30px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* for FP */
+
+.Fp {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+
+.titleFp {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 15px;
+    gap: 140px;
+    align-items: center;
+}
+
+.titleFp .highlight {
+    background-color: black;
+    color: white;
+    font-weight: 600;
+    padding: 12px;
+    font-size: 13px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.titleFp .textNext {
+    font-family: Arial, Helvetica, sans-serifs;
+    color: rgb(53, 53, 53);
+}
+
+
+
+/* responsive for FP */
+@media (max-width: 900px) {
+    
+.titleFp {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 15px;
+    gap: 10px;
+    align-items: center;
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* for Imagae */
+
+.image {
+    display: flex;
+    justify-content: center;
+}
+.dataImage {
+  display: grid;
+  grid-template-columns: 400px 400px 400px  0px;
+  grid-template-rows: 220px 220px;
+  gap: 5px;
+  grid-template-areas: 
+    "box1 box2 box2 ."
+    "box1 box3 box4 .";
+}
+
+.container .box {
+  border: 2px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+}
+[style*="box1"] { background: #222222;   }
+[style*="box2"] { background: #222222;  }
+[style*="box3"] { background: #222222; }
+[style*="box4"] { background: #222222; }
+[style*="box5"] { background: #222222; }
+
+/* ✅ Added below this line */
+.FpImage {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.slider {
+  display: flex;
+  width: 300%;
+  height: 100%;
+  transition: transform 0.6s ease-in-out;
+}
+
+.SlideImage {
+  width: 100%;
+  height: 100%;
+  flex-shrink: 0;
+}
+
+/* colored slides */
+.one .SlideImage:nth-child(1) { background: #e74c3c; }
+.one .SlideImage:nth-child(2) { background: #c0392b; }
+.one .SlideImage:nth-child(3) { background: #ff7675; }
+
+.two .SlideImage:nth-child(1) { background: #27ae60; }
+.two .SlideImage:nth-child(2) { background: #2ecc71; }
+.two .SlideImage:nth-child(3) { background: #1abc9c; }
+
+.three .SlideImage:nth-child(1) { background: #2980b9; }
+.three .SlideImage:nth-child(2) { background: #3498db; }
+.three .SlideImage:nth-child(3) { background: #6dd5fa; }
+
+.four .SlideImage:nth-child(1) { background: #9b59b6; }
+.four .SlideImage:nth-child(2) { background: #8e44ad; }
+.four .SlideImage:nth-child(3) { background: #be93d4; }
+
+/* indicators + buttons */
+.indicators {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: none;
+  gap: 8px;
+}
+.FpImage:hover .indicators {
+  display: flex;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.6);
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.dot.active { background: white; }
+
+.btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255,255,255,0.2);
+  color: white;
+  border: none;
+  font-size: 18px;
+  padding: 5px 8px;
+  cursor: pointer;
+  border-radius: 5px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.FpImage:hover .btn { opacity: 1; }
+.btn.prev { left: 8px; }
+.btn.next { right: 8px; }
+
+
+
+@media (max-width: 1200px) {
+    .dataImage {
+    display: grid;
+    grid-template-columns: 280px 280px 280px  0px;
+    grid-template-rows: 180px 180px;
+    gap: 5px;
+    grid-template-areas: 
+        "box1 box2 box2 ."
+        "box1 box3 box4 .";
+    }
+}
+
+
+
+
+
+
+
+@media (max-width: 800px) {
+    .dataImage {
+        display: none;
+    }
+}
+
+
+
+@media (max-width: 600px) {
+    .dataImage {
+        display: none;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* for Bottom */
+
+.bottom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+    gap: 50px;
+}
+.leftBox {
+    height: 300px;
+    width: 900px;
+}
+.rightBox {
+    height: 320px;
+    width: 290px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+.bottom .leftBox .boxNavBar {
+    border-bottom: solid 4px ;
+    padding: 13px;
+}
+
+.boxNavBar a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: rgb(60, 60, 60);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+.boxNavBar .dontMiss {
+    padding: 13px;
+    color: white;
+    background-color: #222222;
+}
+
+
+.bottom .leftBox .insideBox {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.insideBox .insideBoxLeft{
+    height: 260px;
+    width: 550px;
+}
+
+.insideBox .insideBoxRight {
+    height: 260px;
+    width: 300px;   
+}
+
+
+.insideBox .insideBoxLeft .insideBoxLeftImage {
+    height: 280px;
+    background-color: #222222;
+}
+
+.insideBox .insideBoxRight .insideBoxRightImage {
+    height: 110px;
+    margin-bottom: 20px;
+    width: 270px;
+    background-color: #222222;
+}
+
+.Headings {
+    color: white;
+    border-bottom: solid 3px black;
+    width: 300px;
+}
+
+.rightBox .Headings h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    margin-top: 5px;
+    background-color: #222222;
+    padding: 10px;
+}
+
+
+
+.SocialMedia div {
+    margin-top: 25px;
+    padding: 15px;
+    width: 400px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+
+.SocialMedia div .follow {
+    font-size: 14px;
+    margin-left: 10px;
+    color: black;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 550;
+}
+
+
+
+@media (max-width: 1000px) {
+    .insideBox .insideBoxLeft .insideBoxLeftImage {
+    height: 250px;
+}
+
+.insideBox .insideBoxRight .insideBoxRightImage {
+    height: 120px;
+    margin-bottom: 20px;
+    width: 270px;
+    background-color: #222222;
+}
+
+}
+
+
+@media (max-width: 1100px) { 
+  .rightBox {
+    display: none;
+  }
+}
+
+@media (max-width: 800px) {
+    .bottom {
+        display: none
+    }
+      .rightBox  {
+        display: none;
+    }
+
+}
+
+@media (max-width: 900px) {
+    .insideBoxRight {
+        display: flex;
+        gap: 20px;
+    }
+  
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* for Sliding Text */
+
+.SlidingText {
+    margin-top: 200px;
+    padding: 30px;
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 140px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.MiddlePage {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 120px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.leftPage {
+    height: 1500px;
+    width: 700px;
+    padding: 10px;
+}
+
+.RightPage {
+    border: solid;
+    background-color: #222222;
+    height: 1500px;
+    width: 400px;
+}
+
+.leftPage .titleLeftPage {
+    background-color: #222222;
+    padding: 15px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.titleLeftPage h1 {
+    font-size: 15px;
+}
+
+.Members {
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+.Members .middlePageBoxOne {
+    height: 300px;
+    width: 700px;
+}
+
+.middlePageBoxOne {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.middlePageBoxOne .leftPageBox {
+    width: 300px;
+    height: 250px;
+    background-color: #222222;
+}
+
+.middlePageBoxOne .DocumentsText {
+    width: 300px;
+    height: 200px;
+}
+
+
+.leftPageBox {
+    position: relative;
+}
+
+.leftPage button {
+    position: absolute;
+    bottom: 15px;
+    padding: 10px;
+    width: 100px;
+    text-align: center;
+    background-color: rgb(255, 57, 90);
+    color: white;
+    border: none;
+    left: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.DocumentsText {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 600px;
+    box-sizing: border-box;
+}
+
+.DocumentsText h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+
+.userName {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-family: sans-serif;
+    color: grey;
+    font-size: 15px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.textDocuments {
+    margin-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: grey;
+    width: 100%;
+    max-width: 500px;
+    word-wrap: break-word;
+    box-sizing: border-box;
+}
+
+
+.RightPage {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+.RightPage .titleIcon .ImageIcons {
+    width: 350px;
+    background-color: white;
+    height: 250px;
+    margin: 15px;
+}
+
+
+.descriptionOfImAGE {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.titleIcon {
+    height: 600px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+.titleIcon .titleOFImage {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.titleOFImage h1 {
+    font-size: 15px;
+    margin: 15px;
+}
+
+
+.titleIcon .descriptionOfImAGE p {
+    color: rgb(214, 214, 214);
+    margin: 15px;
+}
+
+.RightPage .TitleAllAbout p {
+    color: rgb(214, 214, 214);
+
+}
+
+.TitleAllAbout {
+    margin: 15px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.TitleAllAbout button {
+    background-color: rgb(255, 57, 90);
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.TitleAllAbout h1 {
+    color: rgb(214, 214, 214);
+}
+
+
+
+.MarketingProductHere {
+    width: 350px;
+    background-color: white;
+    height: 400px;
+}
+
+
+
+
+
+
+
+
+
+
+
+footer {
+    background: #222222;
+    color: #d3d3d3;
+    padding: 20px 0;
+    margin-top: 50px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+    margin: 20px;
+}
+
+.footer-section h3 {
+    color: #fff;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #28a745;
+    padding-bottom: 5px;
+}
+
+.footer-section p,
+.footer-section .contact span {
+    line-height: 1.5;
+}
+
+.footer-section .contact {
+    margin-top: 15px;
+}
+
+.footer-section .contact span {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.footer-section .socials a {
+    color: #d3d3d3;
+    font-size: 1.5em;
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+
+.footer-section .socials a:hover {
+    color: #fff;
+}
+
+.footer-section.links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section.links a {
+    color: #d3d3d3;
+    text-decoration: none;
+    line-height: 2;
+    transition: color 0.3s;
+}
+
+.footer-section.links a:hover {
+    color: #fff;
+}
+
+.footer-section.contact-form .text-input {
+    width: 100%;
+    border: none;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: #555;
+    color: white;
+}
+
+.footer-section.contact-form .btn {
+    background: #28a745;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.footer-section.contact-form .btn:hover {
+    background: #218838;
+}
+
+.footer-bottom {
+    background: #222;
+    color: #888;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 0.9em;
+}
+
+

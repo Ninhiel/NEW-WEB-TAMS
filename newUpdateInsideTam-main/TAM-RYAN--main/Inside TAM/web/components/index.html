@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Arimo:ital,wght@0,400..700;1,400..700&family=Bebas+Neue&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="stylesheet" href="../styles/styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind with custom colors and font -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary-dark': '#1e1e1e',
+                        'accent-red': '#dc2626',
+                        'social-facebook': '#3b5998',
+                        'social-instagram': '#e4405f',
+                        'social-twitter': '#1da1f2',
+                    }
+                }
+            }
+        }
+    </script>
+
+</head>
+
+<body>
+    <header>
+        <div class="Title">
+            <h1>1nside T4ms</h1>
+        </div>
+        <nav>
+            <a href="#">Academics</a>
+            <a href="#">Certificate</a>
+            <a href="#">Teachers</a>
+            <a href="#">About us</a>
+        </nav>
+        <div class="Social-Media">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+        <div class="NavBar">
+            <i class="fa-solid fa-bars menu-toggle" id="menu-toggle"></i>
+            <div class="NavContainer">
+                <p class="exitNavBar">
+                    <i class="fa-solid fa-xmark" id="Close"></i>
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <section>
+        <div class="Middle">
+            <div class="title">
+                <h1>Journey Through Our Events <br> A School Documentation</h1>
+            </div>
+            <div class="banner-feu">
+                <div class="imageExAMPLE" id="slider">
+                    <div class="slide slide1"></div>
+                    <div class="slide slide2"></div>
+                    <div class="slide slide3"></div>
+                </div>
+            </div>
+        </div>
+        <div class="bottomNavBAR">
+            <div class="courses-links">
+                <a href="#">FEU</a>
+                <a href="#">NSTP <i class="fas fa-caret-down"></i></a>
+                <a href="#">PURPOSIVE <i class="fas fa-caret-down"></i></a>
+                <a href="#">EVENTS <i class="fas fa-caret-down"></i></a>
+                <a href="#">FEU JOURNEY <i class="fas fa-caret-down"></i></a>
+            </div>
+            <div class="search">
+                <i class="fas fa-search"></i>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <div class="Fp">
+            <div class="titleFp">
+                <div class="highlight">FEU Roosevelt</div>
+                <div class="textNext">Moments That Matter: A Documentation of FEU Roosevelt Events (School Year 2025–2026)</div>
+            </div>
+        </div>
+        <div class="image">
+            <div class="dataImage">
+                <div class="FpImage one" style="grid-area: box1;">
+                    <div class="slider">
+                        <div class="SlideImage">
+                            <img src="../IMG_1523.JPG" alt="">
+                        </div>
+                        <div class="SlideImage">
+                            <img src="../IMG_1522.JPG" alt="">
+                        </div>
+                        <div class="SlideImage">
+                            <img src="/IMG_1521.JPG" alt="">
+                        </div>
+                    </div>
+                    <button class="btn prev">&#10094;</button>
+                    <button class="btn next">&#10095;</button>
+                    <div class="indicators"></div>
+                </div>
+
+                <div class="FpImage two" style="grid-area: box2;">
+                    <div class="slider">
+                        <div class="SlideImage">
+                            <img src="../IMG_1525.JPG" alt="">
+                        </div>
+                        <div class="SlideImage">
+                            <img src="/IMG_1526.JPG" alt="">
+                        </div>
+                        <div class="SlideImage">
+                            <img src="/IMG_1524.JPG" alt="">
+                        </div>
+                        <div class="SlideImage">
+                            <img src="../1.png" alt="">
+                        </div>
+                        
+                        <div class="SlideImage"></div>
+                    </div>
+                    <button class="btn prev">&#10094;</button>
+                    <button class="btn next">&#10095;</button>
+                    <div class="indicators"></div>
+                </div>
+
+                <div class="FpImage three" style="grid-area: box3;">
+                    <div class="slider">
+                        <div class="SlideImage"></div>
+                        <div class="SlideImage"></div>
+                        <div class="SlideImage"></div>
+                    </div>
+                    <button class="btn prev">&#10094;</button>
+                    <button class="btn next">&#10095;</button>
+                    <div class="indicators"></div>
+                </div>
+
+                <div class="FpImage four" style="grid-area: box4;">
+                    <div class="slider">
+                        <div class="SlideImage"></div>
+                        <div class="SlideImage"></div>
+                        <div class="SlideImage"></div>
+                    </div>
+                    <button class="btn next">&#10095;</button>
+                    <div class="indicators"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- This is the section with the boxes -->
+        <div class="max-w-7xl mx-auto p-4 md:p-8">
+            <nav class="flex flex-wrap border-b border-gray-300 mb-8 space-x-2 md:space-x-4">
+                <button data-category="DON'T MISS" class="filter-tab pb-2 px-1 text-sm font-semibold uppercase tracking-wider text-accent-red border-b-2 border-accent-red transition duration-150 ease-in-out hover:text-red-700">
+                    DON'T MISS
+                </button>
+                <button data-category="ALL" class="filter-tab pb-2 px-1 text-sm font-semibold uppercase tracking-wider text-gray-700 border-b-2 border-transparent hover:border-gray-500 hover:text-gray-900 transition duration-150 ease-in-out">
+                    ALL
+                </button>
+                <button data-category="STYLE" class="filter-tab pb-2 px-1 text-sm font-semibold uppercase tracking-wider text-gray-700 border-b-2 border-transparent hover:border-gray-500 hover:text-gray-900 transition duration-150 ease-in-out">
+                    STYLE
+                </button>
+                <button data-category="VOGUE" class="filter-tab pb-2 px-1 text-sm font-semibold uppercase tracking-wider text-gray-700 border-b-2 border-transparent hover:border-gray-500 hover:text-gray-900 transition duration-150 ease-in-out">
+                    VOGUE
+                </button>
+                <button data-category="HEALTH FITNESS" class="filter-tab pb-2 px-1 text-sm font-semibold uppercase tracking-wider text-gray-700 border-b-2 border-transparent hover:border-gray-500 hover:text-gray-900 transition duration-150 ease-in-out">
+                    HEALTH FITNESS
+                </button>
+            </nav>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <section class="lg:col-span-2 xl:col-span-3 space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <article class="col-span-1">
+                            <div id="content-block-0" class="content-block min-h-[400px] h-full w-full rounded-xl shadow-lg flex flex-col justify-end p-6 text-white font-bold transition duration-300 ease-in-out bg-gray-700 hover:bg-gray-800">
+                                <span class="text-sm font-light">Category: DON'T MISS</span>
+                                <h2 class="text-xl">Main Feature Title Here (Pic 1)</h2>
+                            </div>
+                        </article>
+
+                        <div class="col-span-1 space-y-6">
+                            <article id="content-block-1" class="content-block h-[130px] w-full rounded-xl shadow-lg flex items-center justify-center p-4 text-white text-base font-semibold transition duration-300 ease-in-out bg-gray-500 hover:bg-gray-600">
+                                Must Read Article (Pic 2)
+                            </article>
+                            <article id="content-block-2" class="content-block h-[130px] w-full rounded-xl shadow-lg flex items-center justify-center p-4 text-white text-base font-semibold transition duration-300 ease-in-out bg-gray-500 hover:bg-gray-600">
+                                Must Read Article (Pic 3)
+                            </article>
+                            <article id="content-block-3" class="content-block h-[130px] w-full rounded-xl shadow-lg flex items-center justify-center p-4 text-white text-base font-semibold transition duration-300 ease-in-out bg-gray-500 hover:bg-gray-600">
+                                Must Read Article (Pic 4)
+                            </article>
+                        </div>
+                    </div>
+
+                    <div id="message-box" class="mt-4 p-3 bg-blue-100 text-blue-800 border border-blue-300 rounded-lg hidden">
+                        <p id="message-text">Content successfully updated!</p>
+                    </div>
+                </section>
+
+                <aside class="lg:col-span-1 xl:col-span-1">
+                    <div class="p-4 mb-4 border-b border-gray-300">
+                        <h2 class="text-lg font-bold uppercase tracking-widest text-primary-dark">STAY CONNECTED</h2>
+                    </div>
+
+                    <div class="space-y-4">
+                        <a href="#" class="flex items-center justify-between p-3 bg-white rounded-lg shadow-sm hover:shadow-md transition">
+                            <div class="flex items-center space-x-3">
+                                <i class="fab fa-facebook-f text-social-facebook text-xl"></i>
+                                <span class="text-sm text-gray-700">Follow us on Facebook!</span>
+                            </div>
+                            <span class="text-xs text-white bg-social-facebook px-3 py-1 rounded-full font-semibold hover:opacity-90 transition">Follow</span>
+                        </a>
+                        <a href="#" class="flex items-center justify-between p-3 bg-white rounded-lg shadow-sm hover:shadow-md transition">
+                            <div class="flex items-center space-x-3">
+                                <i class="fab fa-instagram text-social-instagram text-xl"></i>
+                                <span class="text-sm text-gray-700">Check out our Insta!</span>
+                            </div>
+                            <span class="text-xs text-white bg-social-instagram px-3 py-1 rounded-full font-semibold hover:opacity-90 transition">Follow</span>
+                        </a>
+                        <a href="#" class="flex items-center justify-between p-3 bg-white rounded-lg shadow-sm hover:shadow-md transition">
+                            <div class="flex items-center space-x-3">
+                                <i class="fab fa-twitter text-social-twitter text-xl"></i>
+                                <span class="text-sm text-gray-700">See our tweets!</span>
+                            </div>
+                            <span class="text-xs text-white bg-social-twitter px-3 py-1 rounded-full font-semibold hover:opacity-90 transition">Follow</span>
+                        </a>
+                    </div>
+                </aside>
+            </div>
+        </div>
+
+        <div class="SlidingText">
+            <marquee scrollamount="20" direction="left">TRENDING EVENTS</marquee>
+        </div>
+
+        <!-- Second Page -->
+        <div class="MiddlePage">
+            <div class="leftPage">
+                <div class="titleLeftPage">
+                    <h1>About us</h1>
+                </div>
+                <div class="Members">
+                    <div class="middlePageBoxOne">
+                        <div class="leftPageBox">
+                            <img src="" alt="">
+                            <button>View</button>
+                        </div>
+                        <div class="DocumentsText">
+                            <div class="documentTitle">
+                                <h1>My Journey at FEU ROOSEVELT</h1>
+                            </div>
+                            <div class="userName">
+                                <div class="name">
+                                    <p><i class="fa-solid fa-user"></i> Nhiel John Piza</p>
+                                </div>
+                                <div class="status">
+                                    <p><i class="fa-solid fa-laptop-code"></i> Programmer</p>
+                                </div>
+                            </div>
+                            <div class="textDocuments">
+                                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nihil, consectetur. Deserunt provident sunt officia! Nesciunt quas incidunt repudiandae, natus, perferendis libero consequatur aperiam a suscipit, non autem itaque molestias dolore.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="middlePageBoxOne">
+                        <div class="leftPageBox">
+                            <img src="" alt="">
+                            <button>View</button>
+                        </div>
+                        <div class="DocumentsText">
+                            <div class="documentTitle">
+                                <h1>My Journey at FEU ROOSEVELT</h1>
+                            </div>
+                            <div class="userName">
+                                <div class="name">
+                                    <p><i class="fa-solid fa-user"></i> Nhiel John Piza</p>
+                                </div>
+                                <div class="status">
+                                    <p><i class="fa-solid fa-laptop-code"></i> Programmer</p>
+                                </div>
+                            </div>
+                            <div class="textDocuments">
+                                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nihil, consectetur. Deserunt provident sunt officia! Nesciunt quas incidunt repudiandae, natus, perferendis libero consequatur aperiam a suscipit, non autem itaque molestias dolore.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="middlePageBoxOne">
+                        <div class="leftPageBox">
+                            <img src="" alt="">
+                            <button>View</button>
+                        </div>
+                        <div class="DocumentsText">
+                            <div class="documentTitle">
+                                <h1>My Journey at FEU ROOSEVELT</h1>
+                            </div>
+                            <div class="userName">
+                                <div class="name">
+                                    <p><i class="fa-solid fa-user"></i> Nhiel John Piza</p>
+                                </div>
+                                <div class="status">
+                                    <p><i class="fa-solid fa-laptop-code"></i> Programmer</p>
+                                </div>
+                            </div>
+                            <div class="textDocuments">
+                                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nihil, consectetur. Deserunt provident sunt officia! Nesciunt quas incidunt repudiandae, natus, perferendis libero consequatur aperiam a suscipit, non autem itaque molestias dolore.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="middlePageBoxOne">
+                        <div class="leftPageBox">
+                            <img src="" alt="">
+                            <button>View</button>
+                        </div>
+                        <div class="DocumentsText">
+                            <div class="documentTitle">
+                                <h1>My Journey at FEU ROOSEVELT</h1>
+                            </div>
+                            <div class="userName">
+                                <div class="name">
+                                    <p><i class="fa-solid fa-user"></i> Nhiel John Piza</p>
+                                </div>
+                                <div class="status">
+                                    <p><i class="fa-solid fa-laptop-code"></i> Programmer</p>
+                                </div>
+                            </div>
+                            <div class="textDocuments">
+                                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nihil, consectetur. Deserunt provident sunt officia! Nesciunt quas incidunt repudiandae, natus, perferendis libero consequatur aperiam a suscipit, non autem itaque molestias dolore.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="RightPage">
+                <div class="titleIcon">
+                    <div class="ImageIcons">
+                        Add the logo
+                    </div>
+                    <div class="titleOFImage">
+                        <h1>Who does this icon represent?</h1>
+                    </div>
+                    <div class="descriptionOfImAGE">
+                        <div class="dateOFImage">
+                            <p><i class="fa-solid fa-calendar-days"></i> 10/3/2006</p>
+                        </div>
+                        <div class="UserNameIcon">
+                            <p><i class="fa-solid fa-user"></i> Arvin</p>
+                        </div>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur accusamus laudantium sunt fugit eos, voluptatibus, atque cupiditate et at inventore harum aliquam molestias! Perferendis soluta quos atque explicabo aperiam maiores! consectetur adipisicing elit. Nisi beatae, corrupti perferendis, dicta quas hic velit totam doloribus, possimus nobis quam at repellendus molestias incidunt modi iste necessitatibus nostrum facilis.</p>
+                    </div>
+                </div>
+                <div class="TitleAllAbout">
+                    <div class="aboutTitle">
+                        <h1>Behind of the title</h1>
+                    </div>
+                    <div class="descriptionAbout">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque saepe non temporibus placeat voluptates, nisi explicabo dolore in dolorem nesciunt voluptate .</p>
+                    </div>
+                    <div class="buttonSeeMore">
+                        <button>See More.</button>
+                    </div>
+                </div>
+                <div class="MarketingProductHere">
+                    marketingProducts Here
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section about">
+                <h3>About Us</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                <div class="contact">
+                    <span><i class="fas fa-phone"></i> +123 456 789</span>
+                    <span><i class="fas fa-envelope"></i> info@feuroosevelt.edu.ph</span>
+                </div>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Events</a></li>
+                    <li><a href="#">Team</a></li>
+                    <li><a href="#">Mentors</a></li>
+                    <li><a href="#">Gallery</a></li>
+                    <li><a href="#">Terms</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact-form">
+                <h3>Contact Us</h3>
+                <form action="#" method="post">
+                    <input type="email" name="email" class="text-input contact-input" placeholder="Your email address...">
+                    <textarea name="message" class="text-input contact-input" placeholder="Your message..."></textarea>
+                    <button type="submit" class="btn contact-btn">
+                        <i class="fas fa-envelope"></i> Send
+                    </button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 FEU Roosevelt. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="../function/index.js"></script>
+</body>
+
+</html>
